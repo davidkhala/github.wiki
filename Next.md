@@ -13,4 +13,10 @@ Dependencies
 Dependents
 - [Flat Viewer](https://flatgithub.com/)
 
+## Project: Github Spark
+> An AI tool for creating personalized micro apps without coding
+[Intro](https://www.curatifyai.com/github-spark/)
+- of type `microgenerator`
+- Through a natural language editor, a managed runtime environment, and a PWA-enabled dashboard,
+
 
