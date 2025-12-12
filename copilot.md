@@ -8,3 +8,6 @@
 IDE plugin
 - cannot open link and read content
 - When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
+
+# CLI
+in group `gh copilot ...`
