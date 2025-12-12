@@ -3,6 +3,13 @@
 
 ![image](https://github.com/user-attachments/assets/894fb0ce-d18e-4610-8cc4-f0a9fabcb8f9)
 
+# [Tier](https://github.com/features/copilot#pricing)
+Free
+- 50 agent mode or chat requests per month
+- 2,000 completions per month
+
+Pro: $ 10 / month
+
 
 # Copilot Chat
 IDE plugin
