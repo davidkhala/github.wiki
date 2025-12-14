@@ -24,5 +24,10 @@ GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neov
 
 # CLI
 as an extension of `gh`
-- install by `gh extension install github/gh-copilot`
 - start from `gh copilot ...`
+## install
+```
+gh auth login
+gh extension install github/gh-copilot
+```
+## usage
