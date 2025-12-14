@@ -23,4 +23,6 @@ GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neov
 - When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
 
 # CLI
-in group `gh copilot ...`
+as an extension of `gh`
+- install by `gh extension install github/gh-copilot`
+- start from `gh copilot ...`
