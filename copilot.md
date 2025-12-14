@@ -23,11 +23,21 @@ GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neov
 - When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
 
 # CLI
-as an extension of `gh`
-- start from `gh copilot ...`
-## install
+
+
+## deprecated: as extension of `gh`
+install
 ```
 gh auth login
 gh extension install github/gh-copilot
 ```
-## usage
+usage
+`gh copilot ...`
+
+> The gh-copilot extension has been deprecated in favor of the newer GitHub Copilot CLI.
+> For more information, visit:
+> - Copilot CLI: https://github.com/github/copilot-cli
+> - Deprecation announcement: https://github.blog/changelog/2025-09-25-upcoming-deprecation-of-gh-copilot-cli-extension
+
+
+
