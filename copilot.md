@@ -7,7 +7,7 @@ Microsoft developed GitHub Copilot in collaboration with OpenAI.
 
 
 # Features
-[Best practices](https://docs.github.com/en/copilot/get-started/best-practices)
+
 # [web](https://github.com/copilot)
 chat experience
 
