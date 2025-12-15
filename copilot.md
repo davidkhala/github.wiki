@@ -54,7 +54,7 @@ Pro+: $39 / month
 
 Business: $ 19 / user / month
 - All Pro+ features for organization members
-
+- Getting Started: for organization with **GitHub Free** plan
 
 
 
