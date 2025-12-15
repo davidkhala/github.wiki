@@ -47,4 +47,8 @@ Pro: $ 10 / month
 - 300 premium requests to use the latest models and code review
   - you can opt to pay for extra requests ($0.04 per request),
 
+Pro+: $39 / month
+- Access to [GitHub Spark](https://github.com/features/spark)
+- Codex IDE extension support in VS Code
+- 1500 premium requests 
 
