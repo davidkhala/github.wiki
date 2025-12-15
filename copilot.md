@@ -55,9 +55,11 @@ Pro+: $39 / month
 Business: $ 19 / user / month
 - All Pro+ features for organization members
 - Getting Started: for organization with **GitHub Free** plan
-
-
+- User management and usage metrics
+- IP indemnity and data privacy
 
 Enterprise: $ 39 / user / month
 - For GitHub Enterprise Cloud
+- Access to all models
+- 1000 premium requests per user
 
