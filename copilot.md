@@ -5,8 +5,38 @@
 Microsoft developed GitHub Copilot in collaboration with OpenAI.
 - GitHub Copilot is powered by the OpenAI Codex system. 
 
+
+# Features
+
 # [web](https://github.com/copilot)
 chat experience
+
+## Copilot for chat
+
+GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neovim, and the JetBrains suite of IDEs.
+- cannot open link and read content
+- When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
+
+##　Copilot for pull requests
+a GitHub app that organization admins and individual repository owners can install. 
+- GitHub Copilot automatically fills out these tags based on the changed code. 
+
+## Copilot for the CLI
+
+> it can throw obscure find flags to satisfy your query.
+
+### deprecated: `gh copilot`, as extension of `gh`
+install
+```
+gh auth login
+gh extension install github/gh-copilot
+```
+
+> The gh-copilot extension has been deprecated in favor of the newer GitHub Copilot CLI.
+> For more information, visit:
+> - Copilot CLI: https://github.com/github/copilot-cli
+> - Deprecation announcement: https://github.blog/changelog/2025-09-25-upcoming-deprecation-of-gh-copilot-cli-extension
+
 
 # [Tier](https://github.com/features/copilot#pricing)
 Free
@@ -14,30 +44,6 @@ Free
 - 2,000 completions per month
 
 Pro: $ 10 / month
-
-
-# Copilot Chat
-
-GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neovim, and the JetBrains suite of IDEs.
-- cannot open link and read content
-- When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
-
-# CLI
-
-
-## deprecated: as extension of `gh`
-install
-```
-gh auth login
-gh extension install github/gh-copilot
-```
-usage
-`gh copilot ...`
-
-> The gh-copilot extension has been deprecated in favor of the newer GitHub Copilot CLI.
-> For more information, visit:
-> - Copilot CLI: https://github.com/github/copilot-cli
-> - Deprecation announcement: https://github.blog/changelog/2025-09-25-upcoming-deprecation-of-gh-copilot-cli-extension
 
 
 
