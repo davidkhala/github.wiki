@@ -52,11 +52,12 @@ Pro+: $39 / month
 - Codex IDE extension support in VS Code
 - 1500 premium requests 
 
-Business
-- All Pro and Pro+ features for organization members
+Business: $ 19 / user / month
+- All Pro+ features for organization members
 
 
 
-Enterprise
+
+Enterprise: $ 39 / user / month
 - For GitHub Enterprise Cloud
 
