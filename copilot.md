@@ -44,6 +44,7 @@ Free
 - 2,000 completions per month
 
 Pro: $ 10 / month
+- 300 premium requests to use the latest models and code review
 
 
 
