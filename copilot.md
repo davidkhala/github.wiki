@@ -7,7 +7,7 @@ Microsoft developed GitHub Copilot in collaboration with OpenAI.
 
 
 # Features
-
+[Best practices](https://docs.github.com/en/copilot/get-started/best-practices)
 # [web](https://github.com/copilot)
 chat experience
 
@@ -17,7 +17,7 @@ GitHub Copilot is available as an extension for VS Code, Visual Studio, Vim/Neov
 - cannot open link and read content
 - When you update content exclusion settings (such as using copilot.ignore or changing GitHub Copilot Business admin settings), the changes may take up to **30 minutes** to fully propagate across the system.
 
-##　Copilot for pull requests
+## Copilot for pull requests
 a GitHub app that organization admins and individual repository owners can install. 
 - GitHub Copilot automatically fills out these tags based on the changed code. 
 
