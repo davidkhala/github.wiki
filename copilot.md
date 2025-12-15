@@ -62,4 +62,4 @@ Enterprise: $ 39 / user / month
 - For GitHub Enterprise Cloud
 - Access to all models
 - 1000 premium requests per user
-
+- Organization-wide customization and fine-tuning of Copilot models
