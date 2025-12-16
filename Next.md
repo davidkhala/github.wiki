@@ -13,4 +13,5 @@ Dependencies
 Dependents
 - [Flat Viewer](https://flatgithub.com/)
 
+## [Copilot Workspace](https://githubnext.com/projects/copilot-workspace/)
 
