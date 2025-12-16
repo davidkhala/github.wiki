@@ -15,3 +15,10 @@ Dependents
 
 ## [Copilot Workspace](https://githubnext.com/projects/copilot-workspace/)
 > An agentic dev environment, designed for everyday tasks.
+- AI fork of GitHub Codespaces
+
+It is not incubated as standalone
+> On May 30th 2025 we will be concluding the technical preview of Copilot Workspace
+
+It is replaced by...
+> To that end, you should check out VS Code's [Edit](https://code.visualstudio.com/docs/copilot/chat/copilot-edits) and [Agent](https://code.visualstudio.com/docs/copilot/chat/chat-agent-mode) Modes, as well as the newly announced [Copilot Coding Agent](https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/) (née [Project Padawan](https://github.blog/news-insights/product-news/github-copilot-the-agent-awakens/)).
