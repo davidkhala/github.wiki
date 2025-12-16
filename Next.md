@@ -14,4 +14,4 @@ Dependents
 - [Flat Viewer](https://flatgithub.com/)
 
 ## [Copilot Workspace](https://githubnext.com/projects/copilot-workspace/)
-
+> An agentic dev environment, designed for everyday tasks.
