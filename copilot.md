@@ -39,6 +39,9 @@ gh extension install github/gh-copilot
 
 
 # [Tier](https://github.com/features/copilot#pricing)
+[April 20, 2026: pausing new sign-ups](https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/)
+
+
 Free
 - 50 agent mode or chat requests per month
 - 2,000 completions per month
